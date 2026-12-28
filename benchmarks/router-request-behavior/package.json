@@ -9,7 +9,7 @@
     "test": "vitest run --config ./vitest.config.mts"
   },
   "dependencies": {
-    "@tanstack/query-core": "5.108.8"
+    "@tanstack/query-core": "5.108.9"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
